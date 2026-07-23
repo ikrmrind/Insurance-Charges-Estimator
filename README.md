@@ -1,12 +1,12 @@
-# 🏥 Insurance Charges Predictor
+# 🏥 Insurance Charges Predictor with 86% Score Rate 
 
-An end-to-end machine learning project that predicts a person's **medical insurance charges** based on their profile (age, sex, BMI, number of children, and smoking status). Multiple regression models were trained and compared, with **K-Nearest Neighbors Regression (k=30)** selected as the best performer. The trained model is deployed through an interactive **Streamlit** web app for real-time predictions.
+An end-to-end machine learning project that predicts a person's **medical insurance charges** based on their profile (age, sex, BMI, number of children, and smoking status). Multiple regression models were trained and compared, with **K-Nearest Neighbors Regression (n_nabours)** selected as the best performer. The trained model is deployed through an interactive **Streamlit** web app for real-time predictions.
 
 ---
 
 ## 🎥 Demo
 
-> Live demo: **[add your Streamlit Community Cloud link here]**
+> Live demo: **[https://insurance-charges-estimator-2dappzqihj5xzskgrqd8eg.streamlit.app/]**
 
 ---
 
